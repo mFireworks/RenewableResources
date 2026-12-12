@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "pattern": [
+        " I ",
+        "ICI",
+        " I "
+    ],
+    "key": {
+        "I": "minecraft:ice",
+        "C": [
+            "minecraft:small_amethyst_bud",
+            "minecraft:medium_amethyst_bud",
+            "minecraft:large_amethyst_bud",
+            "minecraft:amethyst_cluster"
+        ]
+    },
+    "result": {
+        "id": "minecraft:ice_crystal",
+        "count": 1
+    }
+}

@@ -40,6 +40,7 @@ Within Minecraft, there's a wide range of blocks and items that have a finite am
 | 2 Sand, 2 Suspicious Sand | 4 Suspicious Sand |
 | 2 Gravel, 2 Suspicious Gravel | 4 Suspicious Gravel |
 | 2 Cobblestone, 2 Netherrack | 4 Cinnabar |
+| 4 Ice, 1 Amethyst Bud (any size) | 1 Ice Crystal |
 
 ### Pottery Sherd Recipes
 
@@ -85,6 +86,7 @@ Pottery Sherds follow the same pattern as Smithing Templates, requiring one sher
 | Drowned | Drops Otherside Music Disc when killed by skeleton |
 | Piglin | Drops Pigstep Music Disc when killed by another Piglin |
 | Enderman | Drops Otherside Music Disc when killed by a Warden |
+| Frostbite | Drops Flurry Music Disc when killed by a Stray |
 | Ender Dragon | Chance to Drop a Dragon Head, Elytra, or a Dragon Egg (25% chance for each to drop) |
 | Sculk Catalyst | Drops Echo Shard when broken without Silk Touch |
 

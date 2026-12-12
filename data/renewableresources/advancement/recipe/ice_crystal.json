@@ -1,0 +1,38 @@
+{
+    "criteria": {
+      "has_ice_crystal": {
+        "conditions": {
+          "items": [
+            {
+              "items": [
+                "minecraft:ice",
+                "minecraft:small_amethyst_bud",
+                "minecraft:medium_amethyst_bud",
+                "minecraft:large_amethyst_bud",
+                "minecraft:amethyst_cluster",
+                "minecraft:ice_crystal"
+              ]
+            }
+          ]
+        },
+        "trigger": "minecraft:inventory_changed"
+      },
+      "has_the_recipe": {
+        "conditions": {
+          "recipes": "renewableresources:ice_crystal"
+        },
+        "trigger": "minecraft:recipe_unlocked"
+      }
+    },
+    "requirements": [
+      [
+        "has_ice_crystal",
+        "has_the_recipe"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "renewableresources:ice_crystal"
+      ]
+    }
+  }

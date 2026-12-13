@@ -3,22 +3,25 @@
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "conditions": [
-        {
-          "condition": "minecraft:entity_properties",
-          "entity": "attacker",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:skeletons"
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:entity_properties",
+            "entity": "attacker",
+            "predicate": {
+              "minecraft:entity_type": "#minecraft:skeletons"
+            }
+          },
+          {
+            "type":"location_check",
+            "predicate": {
+              "biomes": "minecraft:sulfur_caves",
+              "structures": "minecraft:mineshaft"
+            }
           }
-        },
-        {
-          "condition":"location_check",
-          "predicate": {
-            "biomes": "minecraft:sulfur_caves",
-            "structures": "minecraft:mineshaft"
-          }
-        }
-      ],
+        ]
+      },
       "entries": [
         {
           "type": "minecraft:item",
